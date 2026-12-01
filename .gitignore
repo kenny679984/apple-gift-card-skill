@@ -1,0 +1,12 @@
+# 本地资料及凭据不纳入技能仓库
+.env
+.env.*
+*.log
+*.pem
+*.key
+__pycache__/
+.DS_Store
+private/
+local/
+*知识库*
+*订单记录*

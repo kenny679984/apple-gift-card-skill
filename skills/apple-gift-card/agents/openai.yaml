@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple 礼品卡购买助手"
+  short_description: "按阶段完成官网电子礼品卡购买、付款恢复和邮件送达核验，保留已有订单断点"
+  default_prompt: "使用 $apple-gift-card 协助购买指定地区的 Apple 电子礼品卡，并跟进到邮件发送或送达。"
